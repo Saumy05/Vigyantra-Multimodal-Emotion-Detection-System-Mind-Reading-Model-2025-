@@ -1,0 +1,16 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Downloaded model files (run backend/scripts/download_models.py)
+backend/models/*.onnx
+backend/models/*.part
+# Node
+frontend/node_modules/
+frontend/dist/
+# Misc
+.env
+.env.local
+.DS_Store
+*.log
